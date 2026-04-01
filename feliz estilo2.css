@@ -1,0 +1,120 @@
+@import url("https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:wght@400;600&display=swap");
+
+:root {
+  --fonte-primaria: "Krona One", sans-serif;
+  --fonte-secundaria: "Montserrat", sans-serif;
+
+  --cor-primaria: #000000;
+  --cor-secundaria: #f6f6f6;
+  --cor-tercearia: #ce2626;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+* {
+  margin: 0%;
+  padding: 0%;
+}
+
+body {
+  box-sizing: border-box;
+  /*height: 100vh; */
+  background-color: var(--cor-secundaria);
+  color: var(--cor-primaria);
+}
+
+.texto-destaque {
+  color: var(--cor-secundaria);
+}
+.titulo-destaque {
+  color: var(--cor-secundaria);
+}
+p {
+  color: var(--cor-primaria));
+
+  margin: 10px;
+  border: 2px (255, 255, 255);
+  padding: 5px;
+}
+
+.cabeca{
+   padding: 2% 0% 0% 15%;
+}
+
+.cabeca_menu{
+  display: flex;
+  gap: 80px;
+}
+
+.cabeca_menu_link{
+  font-family: var(--fonte-secundaria)
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--cor-primaria);
+  text-decoration: none;
+}
+
+.apresentacao_aniversario{
+  padding: 5% 15%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 82px;
+}
+
+.apresentacao_aniversario_conteudo{
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.apresentacao_aniversario_titulo {
+  font-size: 2.25rem;
+  font-family: var(--fonte-primaria);
+}
+
+.apresentacao_aniversario_texto {
+  font-size: 1.5rem;
+  font-family: var(--fonte-secundaria);
+}
+
+.Imagem_aniversario{
+  width: 50%;
+}
+
+.rodape_aniversario {
+  color: var(--cor-primaria);
+  background-color: var(--cor-secundaria);
+  padding: 24px;
+  text-align: center;
+  font-family: var(--fonte-secundaria)
+  font-size: 1.5rem;
+  font-weight: 400;
+}
+
+.forte{
+  color: var(--cor-tercearia);
+}
+
+@media (max-width: 1200px){
+    .cabeca{
+      padding: 10%;
+    }
+
+    .cabeca_menu{
+      justify-content: center;
+    }
+
+  .apresentacao_aniversario{
+      flex-direction: column-reverse;
+      padding: 5%;
+    }
+
+    .apresentacao_aniversario_conteudo{
+      width: auto;
+    }
+}
